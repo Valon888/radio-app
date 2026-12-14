@@ -1,163 +1,163 @@
 # Raporti i kanaleve
 
-Gjeneruar: 2026-12-07T12:47:38.989Z  
+Gjeneruar: 2026-12-14T18:35:30.672Z  
 Rrjeti i testimit ndikon në rezultat (gjeo-bllokime, DNS).
 
 - Kanale të testuara: **12826** (URL: 18543)
-- Punojnë plotësisht: **7592**
-- Punojnë pjesërisht (një burim i vdekur, tjetri jo): **1067**
-- Të bllokuara (401/403, gjeo ose autorizim): **890**
-- Offline (të gjitha burimet): **3277**
+- Punojnë plotësisht: **7501**
+- Punojnë pjesërisht (një burim i vdekur, tjetri jo): **1075**
+- Të bllokuara (401/403, gjeo ose autorizim): **891**
+- Offline (të gjitha burimet): **3359**
 
 ## Sipas shtetit
 
 | Shteti | Kanale | Punojnë | Pjesërisht | Bllokuar | Offline |
 |---|---|---|---|---|---|
-| SHBA (us) | 2122 | 1558 | 192 | 50 | 322 |
-| Të tjera (VOD, të ndryshme) (other) | 1257 | 924 | 49 | 49 | 235 |
-| Indi (in) | 759 | 475 | 120 | 66 | 98 |
-| Gjermani (de) | 492 | 420 | 20 | 26 | 26 |
-| Radio (radio) | 432 | 300 | 2 | 1 | 129 |
-| Rusi (ru) | 406 | 122 | 87 | 63 | 134 |
-| Itali (it) | 294 | 164 | 22 | 14 | 94 |
-| Spanjë (es) | 289 | 129 | 8 | 54 | 98 |
-| Brazil (br) | 279 | 103 | 51 | 21 | 104 |
-| Mbretëria e Bashkuar (uk) | 257 | 102 | 29 | 39 | 87 |
-| Republika Dominikane (do) | 252 | 167 | 6 | 7 | 72 |
-| Francë (fr) | 233 | 121 | 19 | 30 | 63 |
-| Kili (cl) | 228 | 157 | 11 | 15 | 45 |
+| SHBA (us) | 2122 | 1521 | 194 | 50 | 357 |
+| Të tjera (VOD, të ndryshme) (other) | 1257 | 919 | 52 | 48 | 238 |
+| Indi (in) | 759 | 457 | 138 | 66 | 98 |
+| Gjermani (de) | 492 | 407 | 20 | 28 | 37 |
+| Radio (radio) | 432 | 301 | 2 | 3 | 126 |
+| Rusi (ru) | 406 | 112 | 88 | 63 | 143 |
+| Itali (it) | 294 | 166 | 22 | 12 | 94 |
+| Spanjë (es) | 289 | 129 | 8 | 52 | 100 |
+| Brazil (br) | 279 | 96 | 55 | 22 | 106 |
+| Mbretëria e Bashkuar (uk) | 257 | 99 | 29 | 39 | 90 |
+| Republika Dominikane (do) | 252 | 170 | 6 | 4 | 72 |
+| Francë (fr) | 233 | 117 | 17 | 32 | 67 |
+| Kili (cl) | 228 | 159 | 11 | 13 | 45 |
 | Suedi (se) | 202 | 187 | 0 | 8 | 7 |
-| Argjentinë (ar) | 197 | 113 | 15 | 17 | 52 |
-| Holandë (nl) | 192 | 112 | 4 | 16 | 60 |
-| Meksikë (mx) | 176 | 84 | 16 | 17 | 59 |
-| Poloni (pl) | 175 | 83 | 13 | 6 | 73 |
-| Ukrainë (ua) | 172 | 44 | 18 | 66 | 44 |
-| Peru (pe) | 171 | 105 | 28 | 4 | 34 |
-| Kanada (ca) | 167 | 99 | 9 | 29 | 30 |
-| Indonezi (id) | 166 | 93 | 8 | 4 | 61 |
-| Rumani (ro) | 159 | 91 | 7 | 16 | 45 |
-| Turqi (tr) | 155 | 92 | 41 | 6 | 16 |
-| Hungari (hu) | 142 | 30 | 2 | 6 | 104 |
-| Kolumbi (co) | 122 | 63 | 23 | 6 | 30 |
-| Iran (ir) | 121 | 39 | 1 | 1 | 80 |
-| Pakistan (pk) | 103 | 25 | 11 | 4 | 63 |
-| Kinë (cn) | 91 | 42 | 21 | 7 | 21 |
-| Çeki (cz) | 85 | 29 | 3 | 1 | 52 |
-| Ekuador (ec) | 82 | 41 | 8 | 4 | 29 |
-| Vietnam (vn) | 82 | 53 | 14 | 6 | 9 |
-| Honduras (hn) | 80 | 36 | 4 | 1 | 39 |
+| Argjentinë (ar) | 197 | 116 | 14 | 18 | 49 |
+| Holandë (nl) | 192 | 113 | 4 | 15 | 60 |
+| Meksikë (mx) | 176 | 93 | 14 | 17 | 52 |
+| Poloni (pl) | 175 | 83 | 12 | 6 | 74 |
+| Ukrainë (ua) | 172 | 43 | 18 | 66 | 45 |
+| Peru (pe) | 171 | 112 | 29 | 4 | 26 |
+| Kanada (ca) | 167 | 99 | 8 | 30 | 30 |
+| Indonezi (id) | 166 | 81 | 6 | 0 | 79 |
+| Rumani (ro) | 159 | 85 | 6 | 17 | 51 |
+| Turqi (tr) | 155 | 92 | 39 | 6 | 18 |
+| Hungari (hu) | 142 | 29 | 2 | 6 | 105 |
+| Kolumbi (co) | 122 | 65 | 23 | 6 | 28 |
+| Iran (ir) | 121 | 37 | 2 | 1 | 81 |
+| Pakistan (pk) | 103 | 26 | 10 | 4 | 63 |
+| Kinë (cn) | 91 | 38 | 19 | 8 | 26 |
+| Çeki (cz) | 85 | 30 | 3 | 1 | 51 |
+| Ekuador (ec) | 82 | 42 | 8 | 4 | 28 |
+| Vietnam (vn) | 82 | 52 | 14 | 6 | 10 |
+| Honduras (hn) | 80 | 37 | 6 | 1 | 36 |
 | Tajlandë (th) | 77 | 45 | 10 | 8 | 14 |
-| Venezuelë (ve) | 76 | 41 | 6 | 2 | 27 |
-| Greqi (gr) | 74 | 56 | 1 | 4 | 13 |
-| Bolivi (bo) | 74 | 31 | 14 | 2 | 27 |
+| Venezuelë (ve) | 76 | 40 | 5 | 2 | 29 |
+| Greqi (gr) | 74 | 58 | 1 | 4 | 11 |
+| Bolivi (bo) | 74 | 29 | 10 | 3 | 32 |
 | Kore e Jugut (kr) | 73 | 49 | 3 | 2 | 19 |
-| Kosta-Rikë (cr) | 69 | 41 | 7 | 2 | 19 |
+| Kosta-Rikë (cr) | 69 | 42 | 7 | 4 | 16 |
 | Guatemalë (gt) | 66 | 24 | 8 | 0 | 34 |
-| Bullgari (bg) | 65 | 44 | 16 | 1 | 4 |
-| Paraguai (py) | 64 | 45 | 6 | 3 | 10 |
-| Arabi Saudite (sa) | 62 | 29 | 16 | 8 | 9 |
-| Irak (iq) | 62 | 43 | 5 | 1 | 13 |
+| Bullgari (bg) | 65 | 41 | 16 | 1 | 7 |
+| Paraguai (py) | 64 | 36 | 6 | 3 | 19 |
+| Arabi Saudite (sa) | 62 | 28 | 16 | 8 | 10 |
+| Irak (iq) | 62 | 42 | 5 | 2 | 13 |
 | Portugali (pt) | 59 | 34 | 1 | 3 | 21 |
 | Sllovaki (sk) | 59 | 24 | 5 | 1 | 29 |
-| Nigeri (ng) | 55 | 26 | 2 | 6 | 21 |
-| Australi (au) | 54 | 26 | 1 | 3 | 24 |
-| Emiratet e Bashkuara Arabe (ae) | 54 | 30 | 4 | 3 | 17 |
-| Belgjikë (be) | 44 | 14 | 6 | 8 | 16 |
-| Serbi (rs) | 42 | 15 | 2 | 0 | 25 |
-| Salvador (sv) | 39 | 15 | 2 | 0 | 22 |
-| Austri (at) | 38 | 28 | 1 | 1 | 8 |
+| Nigeri (ng) | 55 | 25 | 3 | 7 | 20 |
+| Australi (au) | 54 | 29 | 1 | 3 | 21 |
+| Emiratet e Bashkuara Arabe (ae) | 54 | 31 | 4 | 3 | 16 |
+| Belgjikë (be) | 44 | 13 | 6 | 8 | 17 |
+| Serbi (rs) | 42 | 14 | 2 | 0 | 26 |
+| Salvador (sv) | 39 | 14 | 2 | 0 | 23 |
+| Austri (at) | 38 | 27 | 1 | 1 | 9 |
 | Kazakistan (kz) | 38 | 13 | 2 | 17 | 6 |
 | Kenia (ke) | 38 | 6 | 0 | 0 | 32 |
-| Izrael (il) | 37 | 14 | 1 | 16 | 6 |
-| Mongoli (mn) | 35 | 34 | 1 | 0 | 0 |
-| Liban (lb) | 34 | 26 | 1 | 3 | 4 |
-| Porto-Riko (pr) | 34 | 23 | 1 | 2 | 8 |
+| Izrael (il) | 37 | 16 | 1 | 14 | 6 |
+| Mongoli (mn) | 35 | 33 | 1 | 0 | 1 |
+| Liban (lb) | 34 | 25 | 1 | 3 | 5 |
+| Porto-Riko (pr) | 34 | 23 | 1 | 3 | 7 |
 | Uzbekistan (uz) | 33 | 30 | 2 | 1 | 0 |
 | Katar (qa) | 30 | 13 | 4 | 1 | 12 |
-| Zvicër (ch) | 27 | 19 | 2 | 4 | 2 |
+| Zvicër (ch) | 27 | 18 | 2 | 4 | 3 |
 | Bjellorusi (by) | 26 | 16 | 2 | 0 | 8 |
-| Kamboxhia (kh) | 26 | 12 | 2 | 0 | 12 |
-| Ugandë (ug) | 26 | 10 | 0 | 0 | 16 |
+| Kamboxhia (kh) | 26 | 14 | 2 | 0 | 10 |
+| Ugandë (ug) | 26 | 12 | 0 | 0 | 14 |
 | Kosovë (xk) | 25 | 18 | 3 | 2 | 2 |
-| Finlandë (fi) | 25 | 14 | 4 | 0 | 7 |
-| Gjeorgji (ge) | 25 | 7 | 3 | 4 | 11 |
-| Tajvan (tw) | 25 | 7 | 2 | 3 | 13 |
-| Afrika e Jugut (za) | 24 | 8 | 1 | 2 | 13 |
+| Finlandë (fi) | 25 | 17 | 4 | 0 | 4 |
+| Gjeorgji (ge) | 25 | 7 | 2 | 4 | 12 |
+| Tajvan (tw) | 25 | 6 | 2 | 3 | 14 |
+| Afrika e Jugut (za) | 24 | 14 | 1 | 2 | 7 |
 | Kroaci (hr) | 23 | 10 | 0 | 7 | 6 |
-| Panama (pa) | 23 | 13 | 0 | 0 | 10 |
-| Egjipt (eg) | 22 | 14 | 0 | 2 | 6 |
-| Jordani (jo) | 22 | 16 | 0 | 1 | 5 |
-| Moldavi (md) | 22 | 14 | 3 | 0 | 5 |
+| Panama (pa) | 23 | 15 | 0 | 0 | 8 |
+| Egjipt (eg) | 22 | 13 | 0 | 2 | 7 |
+| Jordani (jo) | 22 | 15 | 0 | 1 | 6 |
+| Moldavi (md) | 22 | 13 | 3 | 1 | 5 |
 | Singapor (sg) | 22 | 13 | 0 | 1 | 8 |
-| Bangladesh (bd) | 21 | 8 | 4 | 1 | 8 |
+| Bangladesh (bd) | 21 | 6 | 0 | 1 | 14 |
 | Slloveni (si) | 21 | 1 | 2 | 1 | 17 |
 | Territoret Palestineze (ps) | 20 | 17 | 0 | 1 | 2 |
 | Estoni (ee) | 19 | 12 | 3 | 1 | 3 |
 | Nikaragua (ni) | 19 | 3 | 1 | 4 | 11 |
-| Senegal (sn) | 19 | 6 | 0 | 1 | 12 |
+| Senegal (sn) | 19 | 7 | 0 | 1 | 11 |
 | Shqipëri (al) | 18 | 15 | 3 | 0 | 0 |
 | Algjeri (dz) | 18 | 3 | 0 | 2 | 13 |
-| Azerbajxhan (az) | 18 | 8 | 1 | 5 | 4 |
-| Côte d’Ivoire (ci) | 18 | 6 | 0 | 0 | 12 |
-| Mianmar (Burmë) (mm) | 18 | 6 | 0 | 0 | 12 |
+| Azerbajxhan (az) | 18 | 10 | 0 | 4 | 4 |
+| Côte d’Ivoire (ci) | 18 | 7 | 0 | 0 | 11 |
+| Mianmar (Burmë) (mm) | 18 | 12 | 1 | 0 | 5 |
 | Norvegji (no) | 18 | 2 | 0 | 14 | 2 |
 | Maqedonia e Veriut (mk) | 16 | 13 | 1 | 0 | 2 |
-| Kamerun (cm) | 16 | 2 | 1 | 1 | 12 |
-| Kongo-Kinshasa (cd) | 16 | 3 | 0 | 0 | 13 |
-| Lituani (lt) | 16 | 3 | 0 | 7 | 6 |
+| Kamerun (cm) | 16 | 7 | 1 | 1 | 7 |
+| Kongo-Kinshasa (cd) | 16 | 5 | 0 | 0 | 11 |
+| Lituani (lt) | 16 | 5 | 0 | 7 | 4 |
 | Malajzi (my) | 16 | 1 | 0 | 7 | 8 |
 | Qipro (cy) | 16 | 9 | 1 | 0 | 6 |
 | Japoni (jp) | 15 | 6 | 2 | 7 | 0 |
 | Marok (ma) | 15 | 6 | 5 | 3 | 1 |
-| RPA i Hong-Kongut (hk) | 15 | 2 | 0 | 6 | 7 |
+| RPA i Hong-Kongut (hk) | 15 | 3 | 0 | 5 | 7 |
 | Sri-Lankë (lk) | 15 | 3 | 3 | 1 | 8 |
-| Afganistan (af) | 14 | 10 | 0 | 0 | 4 |
-| Bosnjë-Hercegovinë (ba) | 14 | 7 | 0 | 1 | 6 |
+| Afganistan (af) | 14 | 6 | 0 | 0 | 8 |
+| Bosnjë-Hercegovinë (ba) | 14 | 5 | 0 | 1 | 8 |
 | Taxhikistan (tj) | 14 | 0 | 3 | 0 | 11 |
 | Haiti (ht) | 13 | 7 | 0 | 1 | 5 |
-| Nepal (np) | 13 | 7 | 1 | 2 | 3 |
+| Nepal (np) | 13 | 6 | 1 | 2 | 4 |
 | Filipine (ph) | 12 | 11 | 0 | 0 | 1 |
-| Ganë (gh) | 12 | 5 | 1 | 0 | 6 |
+| Ganë (gh) | 12 | 6 | 1 | 0 | 5 |
 | Kuvajt (kw) | 12 | 11 | 1 | 0 | 0 |
-| Letoni (lv) | 12 | 3 | 2 | 2 | 5 |
-| Togo (tg) | 12 | 7 | 0 | 0 | 5 |
+| Letoni (lv) | 12 | 2 | 2 | 2 | 6 |
+| Togo (tg) | 12 | 6 | 0 | 0 | 6 |
 | Zelandë e Re (nz) | 12 | 5 | 1 | 2 | 4 |
 | Armeni (am) | 11 | 4 | 1 | 5 | 1 |
 | Luksemburg (lu) | 11 | 9 | 0 | 0 | 2 |
-| Arubë (aw) | 10 | 3 | 5 | 0 | 2 |
-| Benin (bj) | 10 | 6 | 0 | 0 | 4 |
-| Danimarkë (dk) | 10 | 4 | 0 | 3 | 3 |
+| Arubë (aw) | 10 | 4 | 5 | 0 | 1 |
+| Benin (bj) | 10 | 5 | 0 | 0 | 5 |
+| Danimarkë (dk) | 10 | 5 | 0 | 3 | 2 |
 | Irlandë (ie) | 10 | 1 | 0 | 9 | 0 |
 | Maldive (mv) | 10 | 1 | 2 | 1 | 6 |
 | Siri (sy) | 10 | 8 | 2 | 0 | 0 |
-| Laos (la) | 9 | 8 | 0 | 0 | 1 |
+| Laos (la) | 9 | 7 | 0 | 0 | 2 |
 | RPA i Makaos (mo) | 8 | 0 | 0 | 1 | 7 |
 | Turkmenistan (tm) | 8 | 8 | 0 | 0 | 0 |
 | Mal i Zi (me) | 7 | 3 | 0 | 3 | 1 |
 | Kirgizi (kg) | 7 | 0 | 0 | 1 | 6 |
 | Ruandë (rw) | 7 | 7 | 0 | 0 | 0 |
 | Somali (so) | 7 | 0 | 1 | 0 | 6 |
-| Tanzani (tz) | 7 | 4 | 0 | 0 | 3 |
+| Tanzani (tz) | 7 | 3 | 0 | 0 | 4 |
 | Xhamajkë (jm) | 7 | 4 | 1 | 0 | 2 |
-| Burkina-Faso (bf) | 6 | 2 | 0 | 1 | 3 |
-| Islandë (is) | 6 | 4 | 0 | 0 | 2 |
-| Karaibet holandeze (bq) | 6 | 4 | 0 | 0 | 2 |
+| Burkina-Faso (bf) | 6 | 0 | 0 | 3 | 3 |
+| Islandë (is) | 6 | 3 | 0 | 0 | 3 |
+| Karaibet holandeze (bq) | 6 | 3 | 0 | 0 | 3 |
 | Maltë (mt) | 6 | 0 | 1 | 4 | 1 |
 | Martinikë (mq) | 6 | 5 | 0 | 0 | 1 |
-| Mozambik (mz) | 6 | 1 | 2 | 0 | 3 |
+| Mozambik (mz) | 6 | 0 | 2 | 0 | 4 |
 | Sint-Marten (sx) | 6 | 5 | 0 | 0 | 1 |
 | Bahrejn (bh) | 5 | 5 | 0 | 0 | 0 |
 | Guadelupë (gp) | 5 | 5 | 0 | 0 | 0 |
-| Kongo-Brazavilë (cg) | 5 | 2 | 0 | 1 | 2 |
+| Kongo-Brazavilë (cg) | 5 | 1 | 0 | 1 | 3 |
 | Oman (om) | 5 | 4 | 1 | 0 | 0 |
-| Trinidad e Tobago (tt) | 5 | 3 | 1 | 0 | 1 |
-| Bahama (bs) | 4 | 3 | 0 | 0 | 1 |
-| Guajanë (gy) | 4 | 1 | 0 | 1 | 2 |
+| Trinidad e Tobago (tt) | 5 | 4 | 1 | 0 | 0 |
+| Bahama (bs) | 4 | 2 | 0 | 0 | 2 |
+| Guajanë (gy) | 4 | 2 | 0 | 1 | 1 |
 | Guine (gn) | 4 | 2 | 0 | 0 | 2 |
 | Jemen (ye) | 4 | 4 | 0 | 0 | 0 |
 | Kore e Veriut (kp) | 4 | 4 | 0 | 0 | 0 |
 | Kubë (cu) | 4 | 1 | 0 | 1 | 2 |
-| Kurasao (cw) | 4 | 2 | 0 | 0 | 2 |
+| Kurasao (cw) | 4 | 3 | 0 | 0 | 1 |
 | Libi (ly) | 4 | 3 | 1 | 0 | 0 |
 | Mali (ml) | 4 | 0 | 0 | 0 | 4 |
 | Niger (ne) | 4 | 2 | 0 | 0 | 2 |
@@ -175,15 +175,15 @@ Rrjeti i testimit ndikon në rezultat (gjeo-bllokime, DNS).
 | Namibi (na) | 2 | 1 | 0 | 0 | 1 |
 | San-Marino (sm) | 2 | 0 | 0 | 0 | 2 |
 | Surinami (sr) | 2 | 2 | 0 | 0 | 0 |
-| Shën-Luçia (lc) | 2 | 1 | 0 | 0 | 1 |
+| Shën-Luçia (lc) | 2 | 2 | 0 | 0 | 0 |
 | Xhibuti (dj) | 2 | 0 | 0 | 2 | 0 |
 | Andorrë (ad) | 1 | 1 | 0 | 0 | 0 |
 | Antigua e Barbuda (ag) | 1 | 1 | 0 | 0 | 0 |
 | Barbados (bb) | 1 | 1 | 0 | 0 | 0 |
 | Çad (td) | 1 | 1 | 0 | 0 | 0 |
-| Eritre (er) | 1 | 1 | 0 | 0 | 0 |
+| Eritre (er) | 1 | 0 | 0 | 0 | 1 |
 | Gambi (gm) | 1 | 1 | 0 | 0 | 0 |
-| Guajana Franceze (gf) | 1 | 1 | 0 | 0 | 0 |
+| Guajana Franceze (gf) | 1 | 0 | 0 | 0 | 1 |
 | Guam (gu) | 1 | 1 | 0 | 0 | 0 |
 | Guineja e Re-Papua (pg) | 1 | 1 | 0 | 0 | 0 |
 | Ishujt Faroe (fo) | 1 | 1 | 0 | 0 | 0 |
@@ -205,9 +205,9 @@ Rrjeti i testimit ndikon në rezultat (gjeo-bllokime, DNS).
 | RTK 1 | Kosovë | tv | online<br>blocked (HTTP 403) | https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk-sat/index.m3u8 |
 | RTK 2 | Kosovë | tv | blocked (HTTP 403) | https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk2/index.m3u8 |
 | RTK 4 | Kosovë | tv | blocked (HTTP 403)<br>blocked (HTTP 403) | https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk4/index.m3u8 |
-| RTV Besa HD | Kosovë | tv | offline (segment HTTP 404) | https://gjirafa-video-live.gjirafa.net/gjvideo-live-n1/ehn-g2o-v7w-nh4/index.m3u8 |
+| T7 | Kosovë | tv | offline (HTTP 404) | https://gjirafa-video-live.gjirafa.net/gjvideo-livestream-specific/1z8-byc-4ee-lc9/inde... |
 | TV Opoja | Kosovë | tv | online<br>offline (HTTP 404) | https://t1.tvmak.com/tv/TVOPOJA.m3u8 |
-| Zëri TV | Kosovë | tv | offline (HTTP 404) | https://gjirafa-video-live.gjirafa.net/gjvideo-live-n1/jo8-76n-lmx-tv0/index.m3u8 |
+| TV Prizreni | Kosovë | tv | offline (HTTP 404) | https://gjirafa-video-live.gjirafa.net/gjvideo-live/5m0-cok-g5z-1xi/index.m3u8 |
 
 ## Shqipëri: që nuk punojnë plotësisht
 
@@ -259,6 +259,7 @@ Rrjeti i testimit ndikon në rezultat (gjeo-bllokime, DNS).
 | RTS Svet | General | tv | offline (ENOTFOUND) | https://de1.dstv.cx/RTSSvet/index.m3u8 |
 | RTS Trezor | General | tv | offline (ENOTFOUND) | https://de1.dstv.cx/RTSTrezor/index.m3u8 |
 | RTS Zivot | General | tv | offline (ENOTFOUND) | https://de1.dstv.cx/RTSZivot/index.m3u8 |
+| RTV Novi Pazar | General | tv | offline (timeout) | https://tv.rtvnp.rs/stream.m3u8 |
 | Top TV | Muzikë | tv | offline (timeout) | http://82.165.71.58:8081/TopTV/live/playlist.m3u8 |
 | TV Belle Amie | General | tv | offline (EHOSTUNREACH) | http://92.60.238.10:1935/live/belleamie/playlist.m3u8 |
 | TV Duga Plus | Muzikë | tv | offline (EHOSTUNREACH) | http://109.92.29.10:1935/tvduga/tvduga/playlist.m3u8 |
@@ -273,16 +274,14 @@ Rrjeti i testimit ndikon në rezultat (gjeo-bllokime, DNS).
 | 4E | Religious | tv | offline (TypeError)<br>online | http://eu2.tv4e.gr:554/live/smil:myStream.sdp.smil/playlist.m3u8 |
 | ANT1 | Argëtim | tv | blocked (HTTP 403) | https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8 |
 | ART TV | General | tv | offline (HTTP 500) | https://rtmp.win:3696/live/arttvgrlive.m3u8 |
-| Astra TV | Lajme | tv | offline (segment HTTP 404) | https://server.gointernet.gr/live/livestream.m3u8 |
-| Center TV | General | tv | offline (HTTP 404) | https://eu1.streams.gr:8081/centertv/index.m3u8 |
 | DELTA TV | General | tv | offline (TypeError) | http://81.171.10.42:554/liveD/DStream.sdp/playlist.m3u8 |
 | ERT Sports 1 | Sport | tv | blocked (HTTP 403) | http://hbbtvapp.ert.gr/stream.php/v/vid_ertsports_mpeg.2ts |
 | ERT Sports 2 | Sport | tv | blocked (HTTP 403) | http://hbbtvapp.ert.gr/stream.php/v/vid_ertplay2_mpeg.2ts |
 | ERT3 | Argëtim | tv | blocked (HTTP 401) | https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/index.m3u8 |
 | Euro TV | Lajme | tv | offline (ENOTFOUND) | https://lbgo.bozztv.com/ssh101/ssh101/eurotvlive/playlist.m3u8 |
-| Faros TV2 | General | tv | offline (HTTP 404) | https://s1.cystream.net/live/faros2/playlist.m3u8 |
-| Lychnos TV | Religious | tv | offline (HTTP 404) | https://thor.mental-media.gr:19360/imp/imp.m3u8 |
 | Mesogeios TV | General | tv | offline (HTTP 500) | https://rtmp.win:3793/live/mesogeiostvlive.m3u8 |
+| Messatida TV | Muzikë | tv | offline (segment HTTP 404) | https://rtmp.streams.ovh:8081/mtv/index.m3u8 |
+| Nea TV | General | tv | offline (segment HTTP 404)<br>offline (segment HTTP 404) | https://live.neatv.gr:8888/hls/neatv.m3u8 |
 | Netmax TV | Argëtim | tv | offline (HTTP 404) | https://es1.crystalweb.net:1936/netmaxtv/netmaxtv/playlist.m3u8 |
 | Start TV | Lajme | tv | offline (HTTP 404) | https://live.cast-control.eu/StartMedia/StartMedia/playlist.m3u8 |
 | Telekriti | General | tv | offline (HTTP 404) | https://neon.streams.gr:8081/telekriti/index.m3u8 |
@@ -294,31 +293,31 @@ Rrjeti i testimit ndikon në rezultat (gjeo-bllokime, DNS).
 | Kanali | Grupi | Lloji | Gjendja | URL kryesore |
 |---|---|---|---|---|
 | 360 TV | Lajme | tv | offline (HTTP 404) | https://turkmedya-live.ercdn.net/tv360/tv360.m3u8 |
-| A Haber | Turkish - News | tv | online<br>offline (EHOSTUNREACH) | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8 |
-| A2TV | Turkish - General | tv | offline (variant HTTP 502)<br>offline (EHOSTUNREACH) | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8 |
+| A Haber | Turkish - News | tv | slow<br>offline (EHOSTUNREACH) | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8 |
+| A2TV | Turkish - General | tv | slow<br>offline (EHOSTUNREACH) | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8 |
 | Al-Zahra TV Turkic | Turkish - Religious | tv | online<br>offline (EHOSTUNREACH) | https://live.al-zahratv.com/live/playlist.m3u8 |
 | Alanya Posta TV | Turkish - General | tv | offline (ENOTFOUND) | https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8 |
-| ATV | Turkish - General | tv | slow<br>offline (HTTP 502)<br>online | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8 |
+| ATV | Turkish - General | tv | offline (timeout)<br>offline (timeout)<br>offline (timeout) | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8 |
 | ATV Alanya | General | tv | online<br>offline (timeout) | https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8 |
 | Benguturk TV | Turkish - Undefined | tv | online<br>offline (EHOSTUNREACH) | https://tv.ensonhaber.com/benguturk/benguturk.m3u8 |
-| Bir TV | General | tv | offline (HTTP 404) | https://edge.taksimbilisim.com/birtv/bant1/playlist.m3u8 |
-| Bloomberg HT | Turkish - Business | tv | online<br>online<br>blocked (HTTP 403)<br>online<br>offline (HTTP 500) | https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8 |
+| Bloomberg HT | Turkish - Business | tv | online<br>online<br>blocked (HTTP 403)<br>online<br>online | https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8 |
 | Bursa AS TV | Turkish - News | tv | online<br>offline (EAI_AGAIN) | https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8 |
-| Ciftci TV | Turkish - Culture;Education | tv | online<br>offline (timeout) | https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8 |
+| Ciftci TV | Turkish - Culture;Education | tv | online<br>offline (EHOSTUNREACH) | https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8 |
 | Disney Jr. | Animacion | tv | blocked (HTTP 401) | https://saran-live.ercdn.net/disneyjunior/index.m3u8 |
 | Diyanet TV | Turkish - Religious | tv | online<br>offline (EHOSTUNREACH) | https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.... |
 | Diyar TV | Turkish - Religious | tv | online<br>offline (EHOSTUNREACH) | https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8 |
 | Dream Turk | Turkish - Music | tv | online<br>offline (EHOSTUNREACH) | https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8 |
-| Ekoturk | Turkish - News | tv | online<br>offline (timeout) | https://cdn.ekoturk.net/hls/master.m3u8 |
+| Ekoturk | Turkish - News | tv | online<br>offline (EHOSTUNREACH) | https://cdn.ekoturk.net/hls/master.m3u8 |
 | Erzurum Web TV | Turkish - General | tv | offline (HTTP 404) | https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8 |
 | GEM Sport | Sport | tv | blocked (HTTP 403) | https://steep-wildflower-284d.nhhwkiszzzvcuojxdo.workers.dev/?url=https://gg.hls2.xyz/l... |
-| Haber Global | Turkish - News | tv | online<br>offline (timeout) | https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8 |
-| HTSpor TV | Turkish - Sports | tv | online<br>offline (timeout) | https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web |
+| Gonca TV | Turkish - General | tv | offline (HTTP 404) | https://edge1.socialsmart.tv/goncatv/bant1/playlist.m3u8 |
+| Haber Global | Turkish - News | tv | online<br>offline (EHOSTUNREACH) | https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8 |
+| HTSpor TV | Turkish - Sports | tv | offline (segment HTTP 401)<br>offline (EHOSTUNREACH) | https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web |
 | Hunat TV | Turkish - General | tv | online<br>offline (timeout) | https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8 |
 | Kanal 26 | Turkish - General | tv | online<br>offline (EHOSTUNREACH) | https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8 |
-| Kanal 3 | Turkish - General | tv | offline (HTTP 404)<br>offline (EAI_AGAIN)<br>offline (HTTP 404)<br>offline (EHOSTUNREACH)<br>offline (timeout) | https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8 |
+| Kanal 3 | Turkish - General | tv | offline (HTTP 404)<br>offline (EAI_AGAIN)<br>offline (HTTP 404)<br>offline (timeout)<br>offline (timeout) | https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8 |
 | Kanal 32 | Turkish - General | tv | online<br>offline (timeout) | https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8 |
-| Kanal 58 | Turkish - General | tv | online<br>offline (timeout) | https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8 |
+| Kanal 58 | Turkish - General | tv | online<br>offline (EHOSTUNREACH) | https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8 |
 | Kanal 7 | Turkish - Entertainment | tv | offline (segment HTTP 401)<br>offline (HTTP 421) | https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8 |
 | Kanal D Drama | Argëtim | tv | online<br>online<br>blocked (HTTP 403)<br>blocked (HTTP 403) | https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01602-themahqfrance-vivekanald-samsungspai... |
 | Kanal V | Turkish - General | tv | online<br>offline (EHOSTUNREACH) | https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8 |
@@ -327,33 +326,33 @@ Rrjeti i testimit ndikon në rezultat (gjeo-bllokime, DNS).
 | Lalegul TV | Turkish - Religious | tv | online<br>offline (ENOTFOUND)<br>offline (ENOTFOUND) | https://lbl.netmedya.net/hls/lalegultv.m3u8 |
 | Luys TV | Turkish - Culture | tv | online<br>offline (EHOSTUNREACH) | https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac968... |
 | Mercan TV | Turkish - Undefined | tv | online<br>offline (EHOSTUNREACH) | https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8 |
-| Minika Go | Fëmijë | tv | offline (variant HTTP 502)<br>offline (variant HTTP 502) | https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8 |
-| National Geographic | Dokumentarë | tv | blocked (HTTP 401)<br>offline (jo playlist HLS) | https://saran-live.ercdn.net/natgeohd/index.m3u8 |
-| National Geographic Wild | Dokumentarë | tv | blocked (HTTP 401)<br>offline (jo playlist HLS) | https://saran-live.ercdn.net/natgeowild/index.m3u8 |
+| National Geographic | Dokumentarë | tv | blocked (HTTP 401)<br>offline (timeout) | https://saran-live.ercdn.net/natgeohd/index.m3u8 |
+| National Geographic Wild | Dokumentarë | tv | blocked (HTTP 401)<br>offline (timeout) | https://saran-live.ercdn.net/natgeowild/index.m3u8 |
 | Natural TV | Culture | tv | online<br>offline (ETIMEDOUT) | https://edge1.socialsmart.tv/naturaltv/bant1/playlist.m3u8 |
-| NOW TV | Turkish - Entertainment | tv | online<br>offline (ECONNREFUSED) | https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8 |
+| NOW TV | Turkish - Entertainment | tv | slow<br>offline (ECONNREFUSED) | https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8 |
 | Number 1 TV | Turkish - Music | tv | online<br>offline (ECONNRESET) | https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b... |
 | Power Turk | Turkish - Undefined | tv | online<br>offline (ECONNRESET) | https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8 |
 | PowerTurk TV | General | tv | offline (HTTP 421)<br>online | https://powerturk.blutv.com/blutv_powerturk/powerturk_sd.smil/playlist.m3u8 |
 | Sun RTV | Turkish - Undefined | tv | online<br>offline (EHOSTUNREACH) | https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8 |
 | TGRT Haber | Turkish - News | tv | online<br>offline (variant HTTP 404) | https://canli.tgrthaber.com/tgrt.m3u8 |
+| TJK TV | Turkish - Sports | tv | offline (timeout) | https://tjktv-live.tjk.org/tjktv.m3u8 |
 | TJK TV 2 | Sport | tv | blocked (HTTP 401) | https://tjktv-live.tjk.org/tjktv2/tjktv2.m3u8 |
-| TRT 1 | Türkiye | tv | online<br>offline (timeout) | https://tv-trt1.medya.trt.com.tr/master.m3u8 |
+| TRT 1 | Türkiye | tv | online<br>offline (EHOSTUNREACH) | https://tv-trt1.medya.trt.com.tr/master.m3u8 |
 | TRT 2 | General | tv | blocked (HTTP 403) | https://tv-trt2.medya.trt.com.tr/master.m3u8 |
-| TRT Belgesel | Turkish - Documentary | tv | blocked (HTTP 403)<br>offline (timeout)<br>offline (timeout) | https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8 |
-| TRT Çocuk | Türk Çocuk | tv | offline (ERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE)<br>online<br>offline (timeout) | https://tv-trtcocuk.live.trt.com.tr/master.m3u8 |
+| TRT Belgesel | Turkish - Documentary | tv | blocked (HTTP 403)<br>offline (EHOSTUNREACH)<br>offline (timeout) | https://tv-trtbelgesel.medya.trt.com.tr/master.m3u8 |
+| TRT Çocuk | Türk Çocuk | tv | offline (ERR_SSL_SSLV3_ALERT_HANDSHAKE_FAILURE)<br>online<br>offline (EHOSTUNREACH) | https://tv-trtcocuk.live.trt.com.tr/master.m3u8 |
 | TRT Haber | Turkish - News | tv | online<br>offline (EHOSTUNREACH) | https://tv-trthaber.medya.trt.com.tr/master.m3u8 |
-| TRT Kurdi | Undefined | tv | online<br>offline (timeout) | https://tv-trtkurdi.medya.trt.com.tr/master.m3u8 |
-| TRT Muzik | Turkish - Music | tv | online<br>offline (timeout)<br>online | https://tv-trtmuzik.medya.trt.com.tr/master.m3u8 |
+| TRT Kurdi | Undefined | tv | online<br>offline (EHOSTUNREACH) | https://tv-trtkurdi.medya.trt.com.tr/master.m3u8 |
+| TRT Muzik | Turkish - Music | tv | online<br>offline (EHOSTUNREACH)<br>online | https://tv-trtmuzik.medya.trt.com.tr/master.m3u8 |
 | TRT Spor Yildiz | Sport | tv | blocked (segment HTTP 403) | https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor |
-| TRT Turk | Turkish - Undefined | tv | online<br>offline (timeout) | https://tv-trtturk.medya.trt.com.tr/master.m3u8 |
+| TRT Turk | Turkish - Undefined | tv | online<br>offline (EHOSTUNREACH) | https://tv-trtturk.medya.trt.com.tr/master.m3u8 |
 | TRT World | News | tv | online<br>online<br>online<br>offline (HTTP 404) | https://tv-trtworld.medya.trt.com.tr/master.m3u8 |
 | TV 24 | Lajme | tv | offline (HTTP 404) | https://turkmedya-live.ercdn.net/tv24/tv24.m3u8 |
 | TV 41 | General | tv | online<br>offline (timeout)<br>offline (timeout) | https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8 |
-| TV 8 | Turkish - Undefined | tv | online<br>blocked (HTTP 403) | https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3 |
+| TV 8 | Turkish - Undefined | tv | offline (segment HTTP 401)<br>blocked (HTTP 403) | https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3 |
 | TV4 | Turkish - Undefined | tv | offline (HTTP 404) | https://turkmedya-live.ercdn.net/tv4/tv4.m3u8 |
 | Ulke TV | General | tv | offline (timeout) | http://217.174.229.138:8000/play/a0el |
-| Vav TV | Turkish - Undefined | tv | online<br>offline (timeout) | https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8 |
+| Vav TV | Turkish - Undefined | tv | online<br>offline (EHOSTUNREACH) | https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8 |
 | Eurosport 1 Turkiye | General | tv | offline (ENOTFOUND) | https://andro.mangeinde4.lat/checklist/androstreamlivees1.m3u8 |
 | Eurosport 2 Turkiye | General | tv | offline (ENOTFOUND) | https://andro.mangeinde4.lat/checklist/androstreamlivees2.m3u8 |
 
@@ -361,25 +360,24 @@ Rrjeti i testimit ndikon në rezultat (gjeo-bllokime, DNS).
 
 | Kanali | Grupi | Lloji | Gjendja | URL kryesore |
 |---|---|---|---|---|
-| Radio Blue Sky | Kosovë | radio | offline (ECONNREFUSED) | https://stream.radiobluesky.com:8000/bluesky.mp3 |
+| Radio Blue Sky | Kosovë | radio | offline (timeout) | https://stream.radiobluesky.com:8000/bluesky.mp3 |
 | Radio Gjakova | Kosovë | radio | offline (timeout) | https://stream.radiogjakova.com:8000/gjakova.mp3 |
 | Radio Rinia | Kosovë | radio | offline (timeout) | https://stream.radiorinia.com:8000/rinia.mp3 |
 | Urban FM 103.5 | Kosovë | radio | offline (HTTP 404) | https://radio.itprishtina.com/urbanfm.ogg |
-| ArgusRadio | Shqipëri | radio | offline (HTTP 404) | https://stream.argusradio.net/radio.mp3 |
 | LOVE FM: Klasikët e muzikës pop nga vitet '80 deri në ditët e sotme | Shqipëri | radio | offline (HTTP 400) | https://mdstrm.com/audio/66a01759c5aa2b85d66b5933/live.m3u8 |
-| Nest Radio | Shqipëri | radio | offline (timeout) | https://radio.nestnews.al/listen/nest-radio/radio.mp3 |
 | Radio Tirana 1 | Publike | radio | offline (timeout)<br>online | http://91.187.121.202:8000/RadioTirana1 |
 | Radio Tirana 2 | Publike | radio | offline (timeout)<br>online | http://91.187.121.202:8000/RadioTirana2 |
+| Sophie Caffe Radio | Shqipëri | radio | offline (HTML në vend të streamit) | https://sophiecafferadio.live/sophie.mp3 |
 | Top Gold Radio | Shqipëri | radio | blocked (HTTP 403) | https://live.topgold.al/topgold |
+| 021 caffe | Serbi | radio | blocked (HTTP 401) | https://centova.dukahosting.com/proxy/021kafe/stream |
 | Antena Zagreb Uživo | Kroaci | radio | offline (ECONNREFUSED) | http://live.antenazagreb.hr:8002/; |
-| City Radio | Mali i Zi | radio | offline (ECONNREFUSED) | http://eu7.fastcast4u.com:6166/; |
-| HRT HR 2 - Drugi program | Kroaci | radio | offline (ECONNREFUSED) | http://28033.live.streamtheworld.com:3690/PROGRAM2AAC_SC |
-| HRT Radio Sljeme | Kroaci | radio | offline (ECONNREFUSED) | http://27753.live.streamtheworld.com/SLJEMEAAC_SC |
-| Just Music Radio | Maqedoni e Veriut | radio | offline (HTTP 404) | https://radiostream.neotel.mk/justmusicradio |
+| Hrvatski radio - Klasik | Kroaci | radio | offline (HTTP 503) | http://22653.live.streamtheworld.com/HR_CLASSICS_SC |
 | Kanal 103 | Maqedoni e Veriut | radio | offline (HTTP 404) | http://radiostream.neotel.mk/kanal103 |
 | Pink Radio | Serbi | radio | offline (HTTP 404) | http://edge1.pink.rs:1935/radiopinkfta/pink61.smil/playlist.m3u8 |
 | Radio Tvornica | Kroaci | radio | offline (HTTP 502) | https://c8.hostingcentar.com/streams/radiotvornica?type=http&nocache=50001 |
-| Пумпај Радио (Pumpaj Radio | Serbi | radio | offline (timeout) | https://stream.pumpaj.info/listen/pumpaj_radio/radio.mp3 |
+| Star Radio (Plus) Skopje, Macedonia | Maqedoni e Veriut | radio | offline (HTML në vend të streamit) | https://radiostar.pro/stream/starplus.php |
+| Star Radio (World Hits) Skopje, Macedonia | Maqedoni e Veriut | radio | offline (HTML në vend të streamit) | https://radiostar.pro/stream/worldretro.php |
+| Пумпај Радио (Pumpaj Radio | Serbi | radio | offline (HTTP 502) | https://stream.pumpaj.info/listen/pumpaj_radio/radio.mp3 |
 | ABC NewsRadio Australia | Lajme | radio | offline (ENOTFOUND) | https://live-radio01.mediahubaustralia.com/2NWRW/mp3/ |
 | ABC Radio Australia | Ndërkombëtare | radio | offline (ENOTFOUND) | https://live-radio01.mediahubaustralia.com/2LRW/mp3/ |
 | Club FM | Muzikë | radio | offline (timeout) | http://5.39.71.159:8100/ |
@@ -490,6 +488,6 @@ Rrjeti i testimit ndikon në rezultat (gjeo-bllokime, DNS).
 | Saudi Arabia Radio 97 | Arabia Saudite | radio | offline (HTTP 404) | https://stream.radiojar.com/saudiarabic97 |
 | Saudi Arabia Radio 98 | Arabia Saudite | radio | offline (HTTP 404) | https://stream.radiojar.com/saudiarabic98 |
 | Saudi Arabia Radio 99 | Arabia Saudite | radio | offline (HTTP 404) | https://stream.radiojar.com/saudiarabic99 |
-| Sveriges Radio P3 | Suedi | radio | offline (HTML në vend të streamit) | http://sverigesradio.se/topsy/direkt/164-hi-mp3 |
+| Sveriges Radio P3 | Suedi | radio | blocked (HTTP 403) | http://sverigesradio.se/topsy/direkt/164-hi-mp3 |
 | Triple J Australia | Australia | radio | offline (ENOTFOUND) | http://live-radio01.mediahubaustralia.com/2TJW/mp3/ |
 | Urban Hits (Australia) | Hiphop/Rap | radio | offline (ENOTFOUND) | http://live-radio01.mediahubaustralia.com/2URB/mp3/ |
